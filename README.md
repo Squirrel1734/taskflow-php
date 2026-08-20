@@ -76,7 +76,7 @@ php -m | findstr sqlite
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/taskflow-php.git
+git clone https://github.com/Squirrel1734/taskflow-php.git
 cd taskflow-php
 ```
 
