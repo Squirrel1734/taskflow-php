@@ -3,7 +3,9 @@
 A small but production-minded task management app built with **PHP 8**, **PDO**, and **SQLite**.
 
 It is designed as a portfolio project to demonstrate clean project structure, CRUD operations, validation, prepared statements, CSRF protection, filtering, and a simple GitHub Actions workflow.
+## Preview
 
+![TaskFlow Dashboard](docs/taskflow-dashboard.jpg)
 ## Features
 
 - Create tasks with title, description, priority, and due date
