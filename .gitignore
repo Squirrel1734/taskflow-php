@@ -1,0 +1,7 @@
+/storage/*.sqlite
+/storage/*.sqlite-journal
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+.env
